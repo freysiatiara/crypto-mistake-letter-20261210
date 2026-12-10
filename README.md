@@ -1,4 +1,4 @@
-# Tuition, Not Rent — A Letter After a First Crypto Mistake
+# crypto-mistake-letter-20261210
 
 A short, warm letter to a friend after their first crypto mistake: the stomach-drop and the 2 a.m. balance-checking named honestly, then one earned lesson — size every bet so a mistake is tuition, not rent — and encouragement without flattery.
 
